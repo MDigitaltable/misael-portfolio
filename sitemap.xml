@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://misael-portfolio-plum.vercel.app/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://misael-portfolio-plum.vercel.app/about</loc>
@@ -10,11 +10,19 @@
   </url>
   <url>
     <loc>https://misael-portfolio-plum.vercel.app/work</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://misael-portfolio-plum.vercel.app/work/kaizen-cantina-ecommerce-website</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://misael-portfolio-plum.vercel.app/work/tierra-y-fuego-shopify-dropshipping-store</loc>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://misael-portfolio-plum.vercel.app/work/kaizen-cantina-restaurant-brand-concept</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://misael-portfolio-plum.vercel.app/work/el-molino-tortilleria-launch-campaign</loc>

@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WordPress E-commerce Case Study | Kaizen Cantina Store</title>
+<meta name="description" content="How I built Kaizen Cantina&#x27;s WordPress and WooCommerce store for Mexican–Japanese frozen meals in Vancouver: products, Stripe checkout, SEO and a speed fix.">
+<link rel="canonical" href="https://misael-portfolio-plum.vercel.app/work/kaizen-cantina-ecommerce-website">
+<meta name="robots" content="index, follow">
+<meta property="og:site_name" content="Misael Olivares — Digital Marketing Portfolio">
+<meta property="og:locale" content="en_CA">
+<meta property="og:type" content="article">
+<meta property="og:title" content="WordPress E-commerce Case Study | Kaizen Cantina Store">
+<meta property="og:description" content="How I built Kaizen Cantina&#x27;s WordPress and WooCommerce store for Mexican–Japanese frozen meals in Vancouver: products, Stripe checkout, SEO and a speed fix.">
+<meta property="og:url" content="https://misael-portfolio-plum.vercel.app/work/kaizen-cantina-ecommerce-website">
+<meta property="og:image" content="https://misael-portfolio-plum.vercel.app/assets/proj-kaizen-website.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="WordPress E-commerce Case Study | Kaizen Cantina Store">
+<meta name="twitter:description" content="How I built Kaizen Cantina&#x27;s WordPress and WooCommerce store for Mexican–Japanese frozen meals in Vancouver: products, Stripe checkout, SEO and a speed fix.">
+<meta name="twitter:image" content="https://misael-portfolio-plum.vercel.app/assets/proj-kaizen-website.webp">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "Kaizen Cantina Online Store: WordPress & WooCommerce Store for a Mexican–Japanese Frozen Food Brand", "headline": "WordPress E-commerce Case Study | Kaizen Cantina Store", "about": "E-commerce Website Build", "description": "How I built Kaizen Cantina's WordPress and WooCommerce store for Mexican–Japanese frozen meals in Vancouver: products, Stripe checkout, SEO and a speed fix.", "image": "https://misael-portfolio-plum.vercel.app/assets/proj-kaizen-website.webp", "author": {"@type": "Person", "name": "Misael Olivares", "url": "https://misael-portfolio-plum.vercel.app/"}, "url": "https://misael-portfolio-plum.vercel.app/work/kaizen-cantina-ecommerce-website", "inLanguage": "en", "dateCreated": "2026-11"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://misael-portfolio-plum.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "Work", "item": "https://misael-portfolio-plum.vercel.app/work"}, {"@type": "ListItem", "position": 3, "name": "Kaizen Cantina Online Store", "item": "https://misael-portfolio-plum.vercel.app/work/kaizen-cantina-ecommerce-website"}]}</script>
+<script src="../support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+  html{scroll-behavior:smooth}
+  body{margin:0;background:#30362B;font-family:'Manrope',sans-serif;-webkit-font-smoothing:antialiased}
+  ::selection{background:#C4471B;color:#F2E6CE}
+  a{color:#C4471B;text-decoration:none}
+  a:hover{color:#d9602b}
+  *:focus-visible{outline:2px solid #C4471B;outline-offset:2px}
+  [data-reveal]{transition:opacity .7s ease,transform .7s ease}
+  html.om-reveal-ready [data-reveal]:not(.reveal-in){opacity:0;transform:translateY(28px)}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}[data-reveal]{transition:none}}
+  .om-two-col>*{min-width:0}
+  @media (max-width:860px){
+    .om-two-col{grid-template-columns:1fr !important}
+    .om-nav-links{display:none !important}
+    .om-hero-portrait{order:-1}
+    .om-nav-toggle{display:block !important}
+  }
+  @media (max-width:480px){
+    .om-nav-cta{display:none !important}
+  }
+</style>
+</helmet>
+
+<div style="background:#30362B;color:#F2E6CE;overflow-x:hidden;min-height:100vh">
+
+<nav style="position:sticky;top:0;z-index:100;background:rgba(48,54,43,0.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(242,230,206,0.1)">
+  <div style="max-width:1240px;margin:0 auto;padding:18px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px">
+    <a href="../index.html" style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:20px;color:#F2E6CE;letter-spacing:-0.02em">Misael Olivares</a>
+    <div class="om-nav-links" style="display:flex;align-items:center;gap:36px">
+      <a href="../index.html" style="color:#F2E6CE;opacity:0.85;font-size:15px;font-weight:500" style-hover="opacity:1;color:#F2E6CE">Home</a>
+      <a href="../about/index.dc.html" style="color:#F2E6CE;opacity:0.85;font-size:15px;font-weight:500" style-hover="opacity:1;color:#F2E6CE">About</a>
+      <a href="../index.html#skills" style="color:#F2E6CE;opacity:0.85;font-size:15px;font-weight:500" style-hover="opacity:1;color:#F2E6CE">Skills</a>
+      <a href="../work/index.dc.html" style="color:#F2E6CE;opacity:0.85;font-size:15px;font-weight:500" style-hover="opacity:1;color:#F2E6CE">Work</a>
+      <a href="../index.html#certifications" style="color:#F2E6CE;opacity:0.85;font-size:15px;font-weight:500" style-hover="opacity:1;color:#F2E6CE">Certifications</a>
+      <a href="../blog/index.dc.html" style="color:#F2E6CE;opacity:0.85;font-size:15px;font-weight:500" style-hover="opacity:1;color:#F2E6CE">Blog</a>
+      <a href="../index.html#contact" style="color:#F2E6CE;opacity:0.85;font-size:15px;font-weight:500" style-hover="opacity:1;color:#F2E6CE">Contact</a>
+    </div>
+    <a class="om-nav-cta" href="../index.html#contact" style="background:#C4471B;color:#F2E6CE;padding:11px 22px;border-radius:8px;font-size:14px;font-weight:700;white-space:nowrap" style-hover="background:#d9602b">Contact Me</a>
+    <button class="om-nav-toggle" onClick="{{ toggleMobileMenu }}" aria-label="Open navigation menu" aria-expanded="{{ mobileMenuOpen }}" aria-controls="mobile-menu" style="display:none;background:none;border:none;color:#F2E6CE;font-size:26px;cursor:pointer;padding:4px 8px">☰</button>
+  </div>
+  <sc-if value="{{ mobileMenuOpen }}">
+    <div id="mobile-menu" style="display:flex;flex-direction:column;gap:2px;padding:8px 32px 20px;border-top:1px solid rgba(242,230,206,0.1)">
+      <a href="../index.html" onClick="{{ closeMobileMenu }}" style="color:#F2E6CE;padding:12px 0;font-size:16px;font-weight:500">Home</a>
+      <a href="../about/index.dc.html" onClick="{{ closeMobileMenu }}" style="color:#F2E6CE;padding:12px 0;font-size:16px;font-weight:500">About</a>
+      <a href="../index.html#skills" onClick="{{ closeMobileMenu }}" style="color:#F2E6CE;padding:12px 0;font-size:16px;font-weight:500">Skills</a>
+      <a href="../work/index.dc.html" onClick="{{ closeMobileMenu }}" style="color:#F2E6CE;padding:12px 0;font-size:16px;font-weight:500">Work</a>
+      <a href="../index.html#certifications" onClick="{{ closeMobileMenu }}" style="color:#F2E6CE;padding:12px 0;font-size:16px;font-weight:500">Certifications</a>
+      <a href="../blog/index.dc.html" onClick="{{ closeMobileMenu }}" style="color:#F2E6CE;padding:12px 0;font-size:16px;font-weight:500">Blog</a>
+      <a href="../index.html#contact" onClick="{{ closeMobileMenu }}" style="color:#F2E6CE;padding:12px 0;font-size:16px;font-weight:500">Contact</a>
+    </div>
+  </sc-if>
+</nav>
+
+<main style="padding:56px 24px 100px">
+  <article style="max-width:880px;margin:0 auto">
+    <nav aria-label="Breadcrumb" style="margin-bottom:28px">
+      <ol style="list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:14px;font-weight:600">
+        <li><a href="../index.html" style="color:#F2E6CE;opacity:0.7" style-hover="opacity:1;color:#C4471B">Home</a></li>
+        <li aria-hidden="true" style="color:#F2E6CE;opacity:0.4">/</li>
+        <li><a href="../work/index.dc.html" style="color:#F2E6CE;opacity:0.7" style-hover="opacity:1;color:#C4471B">Work</a></li>
+        <li aria-hidden="true" style="color:#F2E6CE;opacity:0.4">/</li>
+        <li aria-current="page" style="color:#C4471B">Kaizen Cantina Online Store</li>
+      </ol>
+    </nav>
+    <div style="font-size:12.5px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#C4471B;margin-bottom:14px">E-commerce Website Build</div>
+    <h1 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(32px,5vw,52px);line-height:1.08;letter-spacing:-0.02em;margin:0 0 36px;color:#F2E6CE;text-wrap:pretty">Kaizen Cantina Online Store<span style="display:block;font-family:'Manrope',sans-serif;font-size:18px;line-height:1.5;font-weight:400;letter-spacing:0;color:#F2E6CE;opacity:0.75;margin-top:12px">WordPress &amp; WooCommerce Store for a Mexican–Japanese Frozen Food Brand</span></h1>
+    <img src="../assets/proj-kaizen-website.webp" alt="Kaizen Cantina online store homepage on desktop and mobile" width="1600" height="900" style="display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:14px;margin-bottom:40px">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:14px;margin-bottom:48px">
+      <div style="background:#414149;border-radius:12px;padding:18px 20px;border:1px solid rgba(242,230,206,0.08)">
+        <div style="font-size:11.5px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#C4471B;margin-bottom:6px">Role</div>
+        <div style="font-size:15px;line-height:1.5;color:#F2E6CE">Solo: strategy, design, build and launch</div>
+      </div>
+      <div style="background:#414149;border-radius:12px;padding:18px 20px;border:1px solid rgba(242,230,206,0.08)">
+        <div style="font-size:11.5px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#C4471B;margin-bottom:6px">Course</div>
+        <div style="font-size:15px;line-height:1.5;color:#F2E6CE">BUS-DM201 Strategic Web Design, Greystone College</div>
+      </div>
+      <div style="background:#414149;border-radius:12px;padding:18px 20px;border:1px solid rgba(242,230,206,0.08)">
+        <div style="font-size:11.5px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#C4471B;margin-bottom:6px">Platform</div>
+        <div style="font-size:15px;line-height:1.5;color:#F2E6CE">WordPress, Astra, WooCommerce</div>
+      </div>
+      <div style="background:#414149;border-radius:12px;padding:18px 20px;border:1px solid rgba(242,230,206,0.08)">
+        <div style="font-size:11.5px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#C4471B;margin-bottom:6px">Timeline</div>
+        <div style="font-size:15px;line-height:1.5;color:#F2E6CE">November 2026</div>
+      </div>
+    </div>
+    <section style="margin-bottom:48px">
+      <h2 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:clamp(20px,2.6vw,24px);line-height:1.3;color:#F2E6CE;margin:0 0 12px">The Challenge</h2>
+      <p style="font-size:16.5px;line-height:1.75;color:#F2E6CE;opacity:0.85;margin:0 0 16px">Kaizen Cantina started as a brand concept. For my Strategic Web Design course, I had to turn it into a working online store: a site that sells Mexican–Japanese frozen meals and taco kits for pickup and local delivery in Vancouver.</p>
+      <p style="font-size:16.5px;line-height:1.75;color:#F2E6CE;opacity:0.85;margin:0 0 16px">The brief was strict. The store had to be built with WordPress, the Astra theme and WooCommerce only, then launched and demonstrated live, from browsing the menu to a completed checkout.</p>
+
+    </section>
+    <section style="margin-bottom:48px">
+      <h2 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:clamp(20px,2.6vw,24px);line-height:1.3;color:#F2E6CE;margin:0 0 12px">Results at a Glance</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:14px">
+        <div style="background:#414149;border-radius:12px;padding:20px;border:1px solid rgba(242,230,206,0.08)">
+          <div style="font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(24px,3vw,30px);line-height:1.1;color:#C4471B">6</div>
+          <div style="font-size:13.5px;line-height:1.45;color:#F2E6CE;opacity:0.75;margin-top:6px">Products live, with SKUs, stock tracking and a family-size option</div>
+        </div>
+        <div style="background:#414149;border-radius:12px;padding:20px;border:1px solid rgba(242,230,206,0.08)">
+          <div style="font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(24px,3vw,30px);line-height:1.1;color:#C4471B">280 ms</div>
+          <div style="font-size:13.5px;line-height:1.45;color:#F2E6CE;opacity:0.75;margin-top:6px">Server response time, down from about 857 ms</div>
+        </div>
+        <div style="background:#414149;border-radius:12px;padding:20px;border:1px solid rgba(242,230,206,0.08)">
+          <div style="font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(24px,3vw,30px);line-height:1.1;color:#C4471B">16 → 11</div>
+          <div style="font-size:13.5px;line-height:1.45;color:#F2E6CE;opacity:0.75;margin-top:6px">Plugins after a performance audit</div>
+        </div>
+        <div style="background:#414149;border-radius:12px;padding:20px;border:1px solid rgba(242,230,206,0.08)">
+          <div style="font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(24px,3vw,30px);line-height:1.1;color:#C4471B">Passed</div>
+          <div style="font-size:13.5px;line-height:1.45;color:#F2E6CE;opacity:0.75;margin-top:6px">End-to-end checkout in Stripe test mode</div>
+        </div>
+      </div>
+
+    </section>
+    <section style="margin-bottom:48px">
+      <h2 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:clamp(20px,2.6vw,24px);line-height:1.3;color:#F2E6CE;margin:0 0 12px">My Approach</h2>
+      <ol style="list-style:none;margin:8px 0 0 7px;padding:0;border-left:2px solid rgba(242,230,206,0.18)">
+        <li style="position:relative;padding:0 0 30px 30px">
+          <span aria-hidden="true" style="position:absolute;left:-10px;top:5px;width:14px;height:14px;border-radius:50%;background:#30362B;border:2px solid #C4471B"></span>
+          <h3 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:18px;line-height:1.3;margin:0 0 6px;color:#F2E6CE">Plan</h3>
+          <p style="font-size:16px;line-height:1.7;color:#F2E6CE;opacity:0.82;margin:0">Defined the product line (taco kits, frozen meals, a ramen and a discovery bundle), the customer (Vancouver home cooks who want chef-made food on busy nights) and the sitemap.</p>
+        </li>
+        <li style="position:relative;padding:0 0 30px 30px">
+          <span aria-hidden="true" style="position:absolute;left:-10px;top:5px;width:14px;height:14px;border-radius:50%;background:#30362B;border:2px solid #C4471B"></span>
+          <h3 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:18px;line-height:1.3;margin:0 0 6px;color:#F2E6CE">Design</h3>
+          <p style="font-size:16px;line-height:1.7;color:#F2E6CE;opacity:0.82;margin:0">Mocked up the homepage for desktop and mobile and set the brand system: the positioning &ldquo;Mexican Soul. Japanese Inspiration.&rdquo;, Fraunces and DM Sans, and a forest green, warm cream and chilli red palette.</p>
+        </li>
+        <li style="position:relative;padding:0 0 30px 30px">
+          <span aria-hidden="true" style="position:absolute;left:-10px;top:5px;width:14px;height:14px;border-radius:50%;background:#30362B;border:2px solid #C4471B"></span>
+          <h3 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:18px;line-height:1.3;margin:0 0 6px;color:#F2E6CE">Build</h3>
+          <p style="font-size:16px;line-height:1.7;color:#F2E6CE;opacity:0.82;margin:0">Built every page in the WordPress block editor on Astra: Home, Shop, How It Works, About, Blog, FAQ, Contact, Pickup &amp; Delivery and the policy pages.</p>
+        </li>
+        <li style="position:relative;padding:0 0 30px 30px">
+          <span aria-hidden="true" style="position:absolute;left:-10px;top:5px;width:14px;height:14px;border-radius:50%;background:#30362B;border:2px solid #C4471B"></span>
+          <h3 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:18px;line-height:1.3;margin:0 0 6px;color:#F2E6CE">Sell</h3>
+          <p style="font-size:16px;line-height:1.7;color:#F2E6CE;opacity:0.82;margin:0">Set up 6 WooCommerce products, Stripe payments in test mode, free pickup or local delivery to East Vancouver postal codes, and Kaizen Rewards, a points-per-dollar loyalty program.</p>
+        </li>
+        <li style="position:relative;padding:0 0 30px 30px">
+          <span aria-hidden="true" style="position:absolute;left:-10px;top:5px;width:14px;height:14px;border-radius:50%;background:#30362B;border:2px solid #C4471B"></span>
+          <h3 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:18px;line-height:1.3;margin:0 0 6px;color:#F2E6CE">Optimize</h3>
+          <p style="font-size:16px;line-height:1.7;color:#F2E6CE;opacity:0.82;margin:0">Wrote an SEO title and meta description for every key page with Rank Math, added alt text to product photos, connected Site Kit by Google and added a Google Map to the Contact page.</p>
+        </li>
+        <li style="position:relative;padding:0 0 0 30px">
+          <span aria-hidden="true" style="position:absolute;left:-10px;top:5px;width:14px;height:14px;border-radius:50%;background:#30362B;border:2px solid #C4471B"></span>
+          <h3 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:18px;line-height:1.3;margin:0 0 6px;color:#F2E6CE">Launch &amp; protect</h3>
+          <p style="font-size:16px;line-height:1.7;color:#F2E6CE;opacity:0.82;margin:0">Ran a pre-launch checklist, published a Refund &amp; Returns policy that follows BC consumer rules for frozen food, and added cookie consent, Wordfence security and BackWPup backups.</p>
+        </li>
+      </ol>
+
+    </section>
+    <div style="border-left:3px solid #C4471B;background:rgba(196,71,27,0.08);border-radius:0 12px 12px 0;padding:18px 22px;margin:0 0 48px;font-size:16px;line-height:1.7;color:#F2E6CE"><strong style="color:#C4471B">Problem I solved:</strong> the school server gives WordPress only 40 MB of memory, and the site kept crashing with 16 plugins installed. I audited every plugin, removed the ones the store didn't need and added WP Super Cache. The crashes stopped and server response time dropped from about 857 ms to about 280 ms.</div>
+    <section style="margin-bottom:48px">
+      <h2 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:clamp(20px,2.6vw,24px);line-height:1.3;color:#F2E6CE;margin:0 0 12px">Inside the Store</h2>
+      <div style="display:grid;gap:32px">
+        <figure style="margin:0">
+          <img src="../assets/kaizen-website-shop.webp" alt="Kaizen Cantina shop page showing frozen meals and taco kits" loading="lazy" width="1200" style="display:block;width:100%;height:auto;border-radius:12px;border:1px solid rgba(242,230,206,0.12)">
+          <figcaption style="font-size:14px;line-height:1.55;color:#F2E6CE;opacity:0.7;margin-top:10px"><strong>Shop:</strong> an SEO-focused intro (&ldquo;Frozen Meals &amp; Taco Kits in Vancouver&rdquo;) above the full product grid.</figcaption>
+        </figure>
+        <figure style="margin:0">
+          <img src="../assets/kaizen-website-product.webp" alt="Birria Ramen product page with size options and price" loading="lazy" width="1200" style="display:block;width:100%;height:auto;border-radius:12px;border:1px solid rgba(242,230,206,0.12)">
+          <figcaption style="font-size:14px;line-height:1.55;color:#F2E6CE;opacity:0.7;margin-top:10px"><strong>Product page:</strong> Birria Ramen as a variable product, with single and family sizes, stock status and SKU.</figcaption>
+        </figure>
+        <figure style="margin:0">
+          <img src="../assets/kaizen-website-checkout.webp" alt="Kaizen Cantina checkout page with order summary" loading="lazy" width="1200" style="display:block;width:100%;height:auto;border-radius:12px;border:1px solid rgba(242,230,206,0.12)">
+          <figcaption style="font-size:14px;line-height:1.55;color:#F2E6CE;opacity:0.7;margin-top:10px"><strong>Checkout:</strong> pickup or local delivery is chosen at checkout, and payment runs through Stripe in test mode.</figcaption>
+        </figure>
+      </div>
+
+    </section>
+    <section style="margin-bottom:48px">
+      <h2 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:clamp(20px,2.6vw,24px);line-height:1.3;color:#F2E6CE;margin:0 0 12px">Decisions I Made Along the Way</h2>
+      <ul style="list-style:none;margin:0;padding:0;font-size:16.5px;line-height:1.7;color:#F2E6CE;opacity:0.85">
+        <li style="position:relative;padding-left:22px;margin-bottom:10px"><span aria-hidden="true" style="position:absolute;left:0;top:11px;width:8px;height:8px;border-radius:2px;background:#C4471B"></span>Replaced Traditional Pozole Rojo with Birria Ramen mid-project, and updated the product, homepage, blog links and Discovery Bundle to match.</li>
+        <li style="position:relative;padding-left:22px;margin-bottom:10px"><span aria-hidden="true" style="position:absolute;left:0;top:11px;width:8px;height:8px;border-radius:2px;background:#C4471B"></span>Set local delivery to seven East Vancouver postal code areas, with free pickup for everyone else.</li>
+        <li style="position:relative;padding-left:22px;margin-bottom:10px"><span aria-hidden="true" style="position:absolute;left:0;top:11px;width:8px;height:8px;border-radius:2px;background:#C4471B"></span>Kept social icons as visuals only until real accounts exist, rather than linking to profiles that don't exist yet.</li>
+      </ul>
+
+    </section>
+    <section style="margin-bottom:48px">
+      <h2 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:clamp(20px,2.6vw,24px);line-height:1.3;color:#F2E6CE;margin:0 0 12px">What I&#x27;d Improve Next</h2>
+      <ul style="list-style:none;margin:0;padding:0;font-size:16.5px;line-height:1.7;color:#F2E6CE;opacity:0.85">
+        <li style="position:relative;padding-left:22px;margin-bottom:10px"><span aria-hidden="true" style="position:absolute;left:0;top:11px;width:8px;height:8px;border-radius:2px;background:#C4471B"></span>Raise the Rank Math scores on the Shop and Contact pages, which are still the weakest pages for SEO.</li>
+        <li style="position:relative;padding-left:22px;margin-bottom:10px"><span aria-hidden="true" style="position:absolute;left:0;top:11px;width:8px;height:8px;border-radius:2px;background:#C4471B"></span>Connect real Instagram and TikTok accounts and add them to the site.</li>
+        <li style="position:relative;padding-left:22px;margin-bottom:10px"><span aria-hidden="true" style="position:absolute;left:0;top:11px;width:8px;height:8px;border-radius:2px;background:#C4471B"></span>Switch Stripe from test mode to live payments if the brand launches for real.</li>
+      </ul>
+
+    </section>
+    <section style="margin-bottom:48px">
+      <h2 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:clamp(20px,2.6vw,24px);line-height:1.3;color:#F2E6CE;margin:0 0 12px">Tools</h2>
+      <div style="display:flex;flex-wrap:wrap;gap:10px"><span style="display:inline-block;font-size:13.5px;font-weight:600;color:#F2E6CE;border:1px solid rgba(242,230,206,0.25);border-radius:999px;padding:7px 14px">WordPress</span><span style="display:inline-block;font-size:13.5px;font-weight:600;color:#F2E6CE;border:1px solid rgba(242,230,206,0.25);border-radius:999px;padding:7px 14px">Astra</span><span style="display:inline-block;font-size:13.5px;font-weight:600;color:#F2E6CE;border:1px solid rgba(242,230,206,0.25);border-radius:999px;padding:7px 14px">WooCommerce</span><span style="display:inline-block;font-size:13.5px;font-weight:600;color:#F2E6CE;border:1px solid rgba(242,230,206,0.25);border-radius:999px;padding:7px 14px">Stripe (test mode)</span><span style="display:inline-block;font-size:13.5px;font-weight:600;color:#F2E6CE;border:1px solid rgba(242,230,206,0.25);border-radius:999px;padding:7px 14px">Rank Math SEO</span><span style="display:inline-block;font-size:13.5px;font-weight:600;color:#F2E6CE;border:1px solid rgba(242,230,206,0.25);border-radius:999px;padding:7px 14px">Site Kit by Google</span><span style="display:inline-block;font-size:13.5px;font-weight:600;color:#F2E6CE;border:1px solid rgba(242,230,206,0.25);border-radius:999px;padding:7px 14px">WP Super Cache</span><span style="display:inline-block;font-size:13.5px;font-weight:600;color:#F2E6CE;border:1px solid rgba(242,230,206,0.25);border-radius:999px;padding:7px 14px">Wordfence</span><span style="display:inline-block;font-size:13.5px;font-weight:600;color:#F2E6CE;border:1px solid rgba(242,230,206,0.25);border-radius:999px;padding:7px 14px">BackWPup</span><span style="display:inline-block;font-size:13.5px;font-weight:600;color:#F2E6CE;border:1px solid rgba(242,230,206,0.25);border-radius:999px;padding:7px 14px">WPForms</span><span style="display:inline-block;font-size:13.5px;font-weight:600;color:#F2E6CE;border:1px solid rgba(242,230,206,0.25);border-radius:999px;padding:7px 14px">WPConsent</span><span style="display:inline-block;font-size:13.5px;font-weight:600;color:#F2E6CE;border:1px solid rgba(242,230,206,0.25);border-radius:999px;padding:7px 14px">Points and Rewards for WooCommerce</span></div>
+
+    </section>
+    <div style="display:flex;flex-wrap:wrap;gap:14px">
+      <a href="../work/index.dc.html" style="display:inline-flex;align-items:center;background:transparent;color:#F2E6CE;border:1.5px solid rgba(242,230,206,0.35);padding:13px 26px;border-radius:8px;font-size:15px;font-weight:700" style-hover="border-color:#C4471B;color:#C4471B">← Back to All Projects</a>
+      <a href="../work/kaizen-cantina-restaurant-brand-concept.dc.html" style="display:inline-flex;align-items:center;background:#C4471B;color:#F2E6CE;padding:13px 26px;border-radius:8px;font-size:15px;font-weight:700" style-hover="background:#d9602b;color:#F2E6CE">See the Original Brand Concept</a>
+      <a href="../index.html#contact" style="display:inline-flex;align-items:center;background:transparent;color:#F2E6CE;border:1.5px solid rgba(242,230,206,0.35);padding:13px 26px;border-radius:8px;font-size:15px;font-weight:700" style-hover="border-color:#C4471B;color:#C4471B">Get in Touch</a>
+    </div>
+    <section style="margin-top:72px;padding-top:40px;border-top:1px solid rgba(242,230,206,0.12)">
+      <h2 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:clamp(20px,2.6vw,24px);line-height:1.3;color:#F2E6CE;margin:0 0 12px">More Case Studies</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin-top:8px">
+          <a href="../work/tierra-y-fuego-shopify-dropshipping-store.dc.html" style="display:flex;flex-direction:column;gap:6px;background:#414149;border-radius:12px;padding:20px;border:1px solid rgba(242,230,206,0.08);color:#F2E6CE" style-hover="border-color:#C4471B;color:#F2E6CE"><span style="font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#C4471B">Shopify Dropshipping Store</span><h3 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:17px;margin:0;line-height:1.3">Tierra y Fuego</h3></a>
+          <a href="../work/kaizen-cantina-restaurant-brand-concept.dc.html" style="display:flex;flex-direction:column;gap:6px;background:#414149;border-radius:12px;padding:20px;border:1px solid rgba(242,230,206,0.08);color:#F2E6CE" style-hover="border-color:#C4471B;color:#F2E6CE"><span style="font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#C4471B">Restaurant Brand Concept</span><h3 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:17px;margin:0;line-height:1.3">Kaizen Cantina</h3></a>
+          <a href="../work/meltnbite-instagram-growth-campaign.dc.html" style="display:flex;flex-direction:column;gap:6px;background:#414149;border-radius:12px;padding:20px;border:1px solid rgba(242,230,206,0.08);color:#F2E6CE" style-hover="border-color:#C4471B;color:#F2E6CE"><span style="font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#C4471B">10-Day Growth Campaign</span><h3 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:17px;margin:0;line-height:1.3">MeltnBite Instagram Campaign</h3></a>
+      </div>
+    </section>
+  </article>
+</main>
+
+<footer style="padding:56px 32px 40px;border-top:1px solid rgba(242,230,206,0.1)">
+  <div style="max-width:1240px;margin:0 auto 48px;padding-bottom:40px;border-bottom:1px solid rgba(242,230,206,0.1);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px">
+    <div>
+      <h2 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(22px,3vw,30px);color:#F2E6CE;margin-bottom:6px;margin-top:0;line-height:1.2">Hiring in Vancouver food &amp; hospitality?</h2>
+      <div style="font-size:15px;color:#F2E6CE;opacity:0.75">Open to digital marketing internships and entry-level roles.</div>
+    </div>
+    <a href="../index.html#contact" style="background:#C4471B;color:#F2E6CE;padding:15px 28px;border-radius:8px;font-size:15px;font-weight:700" style-hover="background:#d9602b;color:#F2E6CE">Let's Work Together</a>
+  </div>
+  <div style="max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:32px">
+    <div>
+      <div style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:18px;color:#F2E6CE;margin-bottom:6px">Misael Olivares</div>
+      <div style="font-size:14px;color:#F2E6CE;opacity:0.6">Digital Marketing Student · Vancouver, BC</div>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:28px">
+      <a href="../index.html" style="font-size:14px;color:#F2E6CE;opacity:0.7" style-hover="opacity:1">Home</a>
+      <a href="../about/index.dc.html" style="font-size:14px;color:#F2E6CE;opacity:0.7" style-hover="opacity:1">About</a>
+      <a href="../index.html#skills" style="font-size:14px;color:#F2E6CE;opacity:0.7" style-hover="opacity:1">Skills</a>
+      <a href="../work/index.dc.html" style="font-size:14px;color:#F2E6CE;opacity:0.7" style-hover="opacity:1">Work</a>
+      <a href="../index.html#certifications" style="font-size:14px;color:#F2E6CE;opacity:0.7" style-hover="opacity:1">Certifications</a>
+      <a href="../blog/index.dc.html" style="font-size:14px;color:#F2E6CE;opacity:0.7" style-hover="opacity:1">Blog</a>
+      <a href="../index.html#contact" style="font-size:14px;color:#F2E6CE;opacity:0.7" style-hover="opacity:1">Contact</a>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:28px">
+      <a href="mailto:mizaac0912@gmail.com" style="font-size:14px;color:#F2E6CE;opacity:0.7" style-hover="opacity:1">Email</a>
+    </div>
+  </div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { mobileMenuOpen: false };
+  renderVals() {
+    return {
+      mobileMenuOpen: this.state.mobileMenuOpen,
+      toggleMobileMenu: () => this.setState(s => ({ mobileMenuOpen: !s.mobileMenuOpen })),
+      closeMobileMenu: () => this.setState({ mobileMenuOpen: false })
+    };
+  }
+}
+</script>
+</body>
+</html>

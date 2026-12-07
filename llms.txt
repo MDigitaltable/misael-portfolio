@@ -1,6 +1,6 @@
 # Misael Olivares — Digital Marketing Portfolio
 
-> Aspiring digital marketer in Vancouver, Canada, and former professional cook with 8+ years in hospitality. Studying the Diploma in Digital Marketing Professional at Greystone College. Focus: SEO, Google Ads, social media marketing, content marketing and marketing analytics, especially for restaurants and local businesses.
+> Aspiring digital marketer in Vancouver, Canada, and former professional cook with 8+ years in hospitality. Studying the Diploma in Digital Marketing Professional at Greystone College. Focus: SEO, Google Ads, e-commerce (WordPress/WooCommerce and Shopify), social media marketing, content marketing and marketing analytics, especially for restaurants and local businesses.
 
 ## Main pages
 - [Home](https://misael-portfolio-plum.vercel.app/): Digital marketing portfolio overview, skills, featured projects, certifications and contact
@@ -9,6 +9,8 @@
 - [Blog](https://misael-portfolio-plum.vercel.app/blog): Restaurant marketing articles
 
 ## Case studies
+- [Kaizen Cantina Online Store: WordPress & WooCommerce Store for a Mexican–Japanese Frozen Food Brand](https://misael-portfolio-plum.vercel.app/work/kaizen-cantina-ecommerce-website): Planned, built and launched a WooCommerce store with Stripe test checkout, local delivery, loyalty program, Rank Math SEO and a speed fix (857 ms to 280 ms).
+- [Tierra y Fuego: Shopify Dropshipping Store for Ceramic Cups from Around the World](https://misael-portfolio-plum.vercel.app/work/tierra-y-fuego-shopify-dropshipping-store): Supplier research, pivot from Mexican clay mugs to world ceramic cups via CJ Dropshipping, product SEO, collections, theme redesign, Canadian tax and shipping setup.
 - [Kaizen Cantina: Mexican–Japanese Restaurant Brand Concept](https://misael-portfolio-plum.vercel.app/work/kaizen-cantina-restaurant-brand-concept): Create a distinctive restaurant concept for premium urban diners.
 - [El Molino: Modern Mexican Tortillería Brand and Launch Campaign](https://misael-portfolio-plum.vercel.app/work/el-molino-tortilleria-launch-campaign): Build awareness and generate pre-launch interest for a new restaurant concept.
 - [MeltnBite: Social Media and Paid Campaign for a Vancouver Brownie Brand](https://misael-portfolio-plum.vercel.app/work/meltnbite-social-paid-campaign): Increase awareness and engagement for a new dessert brand in a competitive local market.

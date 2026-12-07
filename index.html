@@ -144,7 +144,7 @@
       <h2 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(28px,3.6vw,40px);line-height:1.12;letter-spacing:-0.01em;margin:0 0 24px;color:#F2E6CE">About My Digital Marketing Journey</h2>
       <p style="font-size:17px;line-height:1.7;color:#F2E6CE;opacity:0.85;margin:0 0 32px">Former professional cook turned digital marketer. After years in hotel kitchens in Baja California Sur, I'm now studying digital marketing at Greystone College in Vancouver, helping restaurants and food brands grow with Google Ads, social media and SEO, always planned around kitchen capacity, not just reach.</p>
       <div style="display:flex;flex-wrap:wrap;align-items:center;gap:20px">
-        <a href="#" style="display:inline-flex;align-items:center;gap:10px;background:transparent;color:#F2E6CE;padding:15px 28px;border-radius:8px;font-size:15px;font-weight:700;border:1.5px solid #F2E6CE" style-hover="background:#F2E6CE;color:#30362B">Download My Resume</a>
+        <a href="mailto:mizaac0912@gmail.com?subject=Resume%20request%20from%20your%20portfolio" style="display:inline-flex;align-items:center;gap:10px;background:transparent;color:#F2E6CE;padding:15px 28px;border-radius:8px;font-size:15px;font-weight:700;border:1.5px solid #F2E6CE" style-hover="background:#F2E6CE;color:#30362B">Email Me for My Resume</a>
       </div>
     </div>
   </div>
@@ -294,7 +294,7 @@
           Vancouver, BC
         </div>
       </div>
-      <a href="#" style="display:inline-flex;align-items:center;gap:10px;background:#C4471B;color:#F2E6CE;padding:15px 28px;border-radius:8px;font-size:15px;font-weight:700" style-hover="background:#d9602b;color:#F2E6CE">Download Resume</a>
+      <a href="mailto:mizaac0912@gmail.com?subject=Resume%20request%20from%20your%20portfolio" style="display:inline-flex;align-items:center;gap:10px;background:#C4471B;color:#F2E6CE;padding:15px 28px;border-radius:8px;font-size:15px;font-weight:700" style-hover="background:#d9602b;color:#F2E6CE">Email Me for My Resume</a>
     </div>
     <form onSubmit="{{ handleSubmit }}" style="background:#414149;border-radius:18px;padding:40px;display:flex;flex-direction:column;gap:18px;border:1px solid rgba(242,230,206,0.08)">
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:16px">
@@ -424,9 +424,37 @@ class Component extends DCLogic {
     window.removeEventListener('resize', this.onScroll);
   }
 
-  imgPos = {"proj-elmolino":"50% 3.04%","proj-kaizen":"50% 5.76%","proj-meltnbite":"50% 50.27%","proj-meltnbite-ig":"50% 0.45%","proj-partytray":"50% 0.64%","proj-vannatureguide":"50% 0.57%"};
-  slugs = {"kaizen":"kaizen-cantina-restaurant-brand-concept","elmolino":"el-molino-tortilleria-launch-campaign","meltnbite":"meltnbite-social-paid-campaign","meltnbite-ig":"meltnbite-instagram-growth-campaign","partytray":"party-tray-paradise-analytics-dashboard","vannatureguide":"vancouver-nature-guide-seo-dashboard"};
+  imgPos = {"proj-kaizen-website":"50% 50%","proj-tierra-y-fuego":"50% 50%","proj-elmolino":"50% 3.04%","proj-kaizen":"50% 5.76%","proj-meltnbite":"50% 50.27%","proj-meltnbite-ig":"50% 0.45%","proj-partytray":"50% 0.64%","proj-vannatureguide":"50% 0.57%"};
+  slugs = {"kaizenweb":"kaizen-cantina-ecommerce-website","tierrayfuego":"tierra-y-fuego-shopify-dropshipping-store","kaizen":"kaizen-cantina-restaurant-brand-concept","elmolino":"el-molino-tortilleria-launch-campaign","meltnbite":"meltnbite-social-paid-campaign","meltnbite-ig":"meltnbite-instagram-growth-campaign","partytray":"party-tray-paradise-analytics-dashboard","vannatureguide":"vancouver-nature-guide-seo-dashboard"};
   projectsData = [
+    {
+      id: 'kaizenweb', category: 'E-commerce Website Build', title: 'Kaizen Cantina Online Store', subtitle: 'WordPress & WooCommerce Store for a Mexican\u2013Japanese Frozen Food Brand',
+      imgId: 'proj-kaizen-website', imgPlaceholder: 'Kaizen Cantina online store on desktop and mobile',
+      challenge: 'Turn the Kaizen Cantina brand concept into a working online store for frozen meals and taco kits in Vancouver, using WordPress, Astra and WooCommerce only.',
+      approach: 'Planned, designed, built and launched the store: 6 products, Stripe test-mode checkout, pickup and local delivery, a loyalty program, Rank Math SEO and a speed fix that cut server response from about 857 ms to 280 ms.',
+      deliverables: 'Sitemap, homepage mockups, 12+ pages, WooCommerce products, payments, shipping zones, policy pages, SEO setup, security and backups.',
+      hasStats: true, ctaLabel: 'View E-commerce Case Study',
+      stats: [
+        { value: '6', label: 'Products live' },
+        { value: '280 ms', label: 'Server response (from 857 ms)' },
+        { value: '16 \u2192 11', label: 'Plugins after audit' },
+        { value: 'Passed', label: 'Stripe test checkout' }
+      ]
+    },
+    {
+      id: 'tierrayfuego', category: 'Shopify Dropshipping Store', title: 'Tierra y Fuego', subtitle: 'Shopify Dropshipping Store for Ceramic Cups from Around the World',
+      imgId: 'proj-tierra-y-fuego', imgPlaceholder: 'Tierra y Fuego Shopify store on desktop and mobile',
+      challenge: 'Launch a Shopify dropshipping store with at least three products, starting from the idea of Mexican clay mugs.',
+      approach: 'Supplier research led me to pivot to ceramic cups from Japan, China and Europe via CJ Dropshipping. I listed and priced the products, organized them by tradition, redesigned the theme and tested checkout with Canadian taxes.',
+      deliverables: 'Supplier research, product listings and SEO, collections, theme redesign, tax and shipping setup, policy pages and a test checkout.',
+      hasStats: true, ctaLabel: 'View Shopify Case Study',
+      stats: [
+        { value: '3', label: 'Products sourced via CJ' },
+        { value: '4', label: 'Shop-by-tradition collections' },
+        { value: '$75', label: 'Free-shipping threshold' },
+        { value: 'Passed', label: 'Test checkout with taxes' }
+      ]
+    },
     {
       id: 'kaizen', category: 'Restaurant Brand Concept', title: 'Kaizen Cantina', subtitle: 'Mexican–Japanese Restaurant Brand Concept',
       imgId: 'proj-kaizen', imgPlaceholder: 'Kaizen Cantina brand concept image',
@@ -497,9 +525,9 @@ class Component extends DCLogic {
     { title: 'Google Ads & Paid Advertising', items: ['Google Ads Search campaigns', 'Google Ads Display advertising', 'PPC campaign optimization', 'Audience targeting', 'Campaign measurement and conversion tracking', 'Paid advertising strategy'] },
     { title: 'Social Media Marketing & Engagement', items: ['Social media strategy', 'Social media content planning', 'Instagram marketing', 'Audience engagement'] },
     { title: 'Marketing Analytics & Performance', items: ['Google Analytics 4', 'Looker Studio dashboards', 'Campaign KPIs and KPI analysis', 'Performance reporting'] },
-    { title: 'Content & Website Marketing', items: ['SEO content writing', 'Website and landing-page optimization', 'Conversion rate optimization fundamentals', 'A/B testing', 'Branding', 'Canva and content creation'] }
+    { title: 'Content & Website Marketing', items: ['SEO content writing', 'Website and landing-page optimization', 'Conversion rate optimization fundamentals', 'A/B testing', 'Branding', 'Canva and content creation', 'WordPress & WooCommerce stores', 'Shopify store setup'] }
   ];
-  toolsListData = ['Google Ads', 'Google Analytics 4', 'Google Search Console', 'Looker Studio', 'Semrush', 'HubSpot', 'Stukent Mimic Pro', 'Canva Pro', 'Wix', 'Google Workspace', 'CapCut', 'Claude Design'];
+  toolsListData = ['Google Ads', 'Google Analytics 4', 'Google Search Console', 'Looker Studio', 'Semrush', 'HubSpot', 'Stukent Mimic Pro', 'Canva Pro', 'WordPress', 'WooCommerce', 'Shopify', 'Google Workspace', 'CapCut', 'Claude Design'];
 
   credentialsData = [
     { org: 'Greystone College', date: 'In progress', title: 'Diploma in Digital Marketing Professional', desc: 'Vancouver, BC — practical training across paid media, analytics and campaign strategy.', link: '#' },
