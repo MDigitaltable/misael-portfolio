@@ -9,12 +9,24 @@
       "destination": "/about/index.dc.html"
     },
     {
+      "source": "/skills",
+      "destination": "/skills/index.dc.html"
+    },
+    {
       "source": "/work",
       "destination": "/work/index.dc.html"
     },
     {
+      "source": "/certifications",
+      "destination": "/certifications/index.dc.html"
+    },
+    {
       "source": "/blog",
       "destination": "/blog/index.dc.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/contact/index.dc.html"
     },
     {
       "source": "/blog/:slug",

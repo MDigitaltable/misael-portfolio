@@ -3,8 +3,11 @@
 > Aspiring digital marketer in Vancouver, Canada, and former professional cook with 8+ years in hospitality. Studying the Diploma in Digital Marketing Professional at Greystone College. Focus: SEO, Google Ads, e-commerce (WordPress/WooCommerce and Shopify), social media marketing, content marketing and marketing analytics, especially for restaurants and local businesses.
 
 ## Main pages
-- [Home](https://misael-portfolio-plum.vercel.app/): Digital marketing portfolio overview, skills, featured projects, certifications and contact
+- [Home](https://misael-portfolio-plum.vercel.app/): Digital marketing portfolio overview with previews of skills, featured projects, certifications and contact
 - [About](https://misael-portfolio-plum.vercel.app/about): From hospitality to digital marketing, education, skills, approach and goals
+- [Skills](https://misael-portfolio-plum.vercel.app/skills): SEO, Google Ads, social media, analytics, e-commerce and branding skills, tools, and the projects that show each one
+- [Certifications](https://misael-portfolio-plum.vercel.app/certifications): Google Ads, Google Analytics, HubSpot and Stukent certifications, Greystone College diploma, and where each was applied
+- [Contact](https://misael-portfolio-plum.vercel.app/contact): Contact form and email for hiring or restaurant marketing inquiries
 - [Projects](https://misael-portfolio-plum.vercel.app/work): Digital marketing projects and case studies
 - [Blog](https://misael-portfolio-plum.vercel.app/blog): Restaurant marketing articles
 
